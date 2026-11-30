@@ -118,7 +118,6 @@ Projects marked 📦 are archived or no longer maintained but kept for reference
 #### Homebridge / HomeKit
 
 - [uboness/homebridge-dirigera](https://github.com/uboness/homebridge-dirigera) - Homebridge plugin.
-- [matteovivona/homebridge-dirigera-ng](https://github.com/matteovivona/homebridge-dirigera-ng) - Maintained fork of the plugin above.
 - [lifeonmonday/homebridge-dirigera-custom-platform](https://github.com/lifeonmonday/homebridge-dirigera-custom-platform) - Platform for Zigbee devices the official HomeKit bridge doesn't expose.
 - [larrrssss/homebridge-dirigera-power-switch](https://github.com/larrrssss/homebridge-dirigera-power-switch) - Virtual switch driven by outlet power consumption.
 
