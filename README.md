@@ -326,6 +326,7 @@ Projects marked 📦 are archived or no longer maintained but kept for reference
 - [jfedor2/ikea-tradfri-google-assistant](https://github.com/jfedor2/ikea-tradfri-google-assistant) - Google Assistant support.
 - [Blubbaa/ikea-tradfri-skill](https://github.com/Blubbaa/ikea-tradfri-skill) - Mycroft voice skill.
 - [KerberosClaw/kc_tradfri_mcp](https://github.com/KerberosClaw/kc_tradfri_mcp) - MCP server for LLM control over CoAP.
+- [bombsimon/dirigera-mcp](https://github.com/bombsimon/dirigera-mcp) - MCP server for DIRIGERA based on OpenAPI spec.
 - [bgromov/tradfri_ros](https://github.com/bgromov/tradfri_ros) - ROS interface.
 - [AndreiFAD/Tradfri-Ikea-Gateway-auto-reboot](https://github.com/AndreiFAD/Tradfri-Ikea-Gateway-auto-reboot) - Daily gateway reboot with `aiocoap`.
 
