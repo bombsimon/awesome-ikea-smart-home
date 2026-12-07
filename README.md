@@ -256,7 +256,6 @@ Projects marked 📦 are archived or no longer maintained but kept for reference
 #### Home Assistant
 
 - [Home Assistant IKEA TRÅDFRI](https://www.home-assistant.io/integrations/tradfri/) - Built in integration, powered by `pytradfri`.
-- [chkuendig/hass-tradfri-beta](https://github.com/chkuendig/hass-tradfri-beta) - Custom integration adding gateway admin (pairing, naming, groups) without the IKEA app.
 
 #### Homebridge / HomeKit
 
